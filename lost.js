@@ -6,7 +6,7 @@ const imageInput = document.getElementById("itemImage");
 
 // Temporary storage key.
 // Confirm the shared key with Member 4 before integration.
-const STORAGE_KEY = "lostItems";
+const STORAGE_KEY = "items";
 
 // Prevent future dates.
 dateInput.max = new Date().toISOString().split("T")[0];
