@@ -1,0 +1,262 @@
+
+/* CAMPUS LOST AND FOUND - MEMBER 2 */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #F4F6FB;
+    color: #171B2C;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: #FFFFFF;
+    min-height: 85px;
+    padding: 15px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #E8EAF0;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.brand {
+    color: #171B2C;
+    text-decoration: none;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.brand-icon {
+    display: inline-grid;
+    place-items: center;
+    background: #3547B3;
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    margin-right: 8px;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: #454957;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.navbar nav a:hover {
+    color: #3547B3;
+}
+
+/* PAGE */
+
+.container {
+    max-width: 850px;
+    margin: 55px auto;
+    padding: 0 20px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.eyebrow {
+    color: #3547B3;
+    font-weight: bold;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.intro h1 {
+    font-size: 40px;
+    margin: 18px 0 12px;
+    color: #171B2C;
+}
+
+.intro p {
+    color: #737987;
+    line-height: 1.7;
+}
+
+/* FORM CARD */
+
+.form-card {
+    background: #FFFFFF;
+    padding: 38px;
+    border-radius: 16px;
+    border: 1px solid #E9EBF1;
+    box-shadow: 0 8px 30px rgba(30,42,80,0.07);
+}
+
+.form-card h2 {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #858B98;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+/* INPUTS */
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 9px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #DFE3EB;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    background: #FFFFFF;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #3547B3;
+    box-shadow: 0 0 0 3px rgba(53,71,179,0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group small {
+    display: block;
+    color: #858B98;
+    margin-top: 7px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* BUTTONS */
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.cancel-btn {
+    text-decoration: none;
+    color: #3547B3;
+    border: 1px solid #D9DEEC;
+    padding: 14px 22px;
+    border-radius: 9px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.submit-btn {
+    background: #3547B3;
+    color: #FFFFFF;
+    border: none;
+    padding: 15px 23px;
+    border-radius: 9px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.submit-btn:hover {
+    background: #293A9B;
+}
+
+/* MESSAGE */
+
+#message {
+    display: none;
+    padding: 13px;
+    margin-top: 15px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+#message.success {
+    display: block;
+    background: #E9F7EF;
+    color: #216A40;
+}
+
+#message.error {
+    display: block;
+    background: #FFF0F0;
+    color: #A52C2C;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 650px) {
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar nav {
+        gap: 13px;
+    }
+
+    .navbar nav a {
+        font-size: 12px;
+    }
+
+    .intro h1 {
+        font-size: 30px;
+    }
+
+    .form-card {
+        padding: 23px 18px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .submit-btn,
+    .cancel-btn {
+        width: 100%;
+        text-align: center;
+    }
+}
