@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Report Found Item | Campus Lost & Found</title>
+
+    <link rel="stylesheet" href="found.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <header class="navbar">
+
+        <a href="index.html" class="brand">
+            <span class="brand-icon">⌂</span>
+            Campus Lost & Found
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="lost.html">Report Lost</a>
+            <a href="found.html">Report Found</a>
+            <a href="view.html">Browse Items</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Main Content -->
+
+    <main class="container">
+
+        <div class="intro">
+
+            <span class="eyebrow">CAMPUS COMMUNITY</span>
+
+            <h1>Report a Found Item</h1>
+
+            <p>
+                Found something on campus?
+                Submit the details below to help
+                return it to its rightful owner.
+            </p>
+
+        </div>
+
+
+        <!-- Found Item Form -->
+
+        <section class="form-card">
+
+            <h2>Found Item Details</h2>
+
+            <p class="subtitle">
+                Please provide accurate information about the item.
+            </p>
+
+
+            <form id="foundForm">
+
+                <div class="form-group">
+
+                    <label for="itemName">Item Name *</label>
+
+                    <input
+                        type="text"
+                        id="itemName"
+                        placeholder="e.g. Black Wallet"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="category">Category *</label>
+
+                        <select id="category" required>
+
+                            <option value="">Select category</option>
+
+                            <option>Electronics</option>
+                            <option>Books</option>
+                            <option>Accessories</option>
+                            <option>Documents</option>
+                            <option>Clothing</option>
+                            <option>Other</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="dateFound">Date Found *</label>
+
+                        <input
+                            type="date"
+                            id="dateFound"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="location">Found Location *</label>
+
+                    <input
+                        type="text"
+                        id="location"
+                        placeholder="e.g. College Library"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="description">Description *</label>
+
+                    <textarea
+                        id="description"
+                        rows="4"
+                        placeholder="Describe the found item..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="contact">Contact Information *</label>
+
+                    <input
+                        type="text"
+                        id="contact"
+                        placeholder="Email or phone number"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="itemImage">
+                        Upload Image (Optional)
+                    </label>
+
+                    <input
+                        type="file"
+                        id="itemImage"
+                        accept="image/png,image/jpeg,image/webp"
+                    >
+
+                    <small>
+                        Maximum image size: 1 MB.
+                    </small>
+
+                </div>
+
+
+                <div id="message" role="status" aria-live="polite"></div>
+
+
+                <div class="form-actions">
+
+                    <a href="index.html" class="cancel-btn">
+                        Back to Home
+                    </a>
+
+                    <button type="submit" class="submit-btn">
+                        + Submit Found Item
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <script src="found.js"></script>
+
+</body>
+
+</html>
