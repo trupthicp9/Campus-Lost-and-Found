@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Items | Campus Lost & Found</title>
+    <link rel="stylesheet" href="view.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-icon">C</span>
+            <span>Campus Lost & Found</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="lost.html">Report Lost</a>
+            <a href="found.html">Report Found</a>
+            <a href="view.html" class="active">View Items</a>
+        </div>
+    </nav>
+
+    <main class="container">
+
+        <section class="page-heading">
+            <h1>Browse Items</h1>
+            <p>Search and explore lost and found items reported on campus.</p>
+        </section>
+
+        <section class="filter-section">
+
+            <div class="search-box">
+                <label for="searchInput">Search items</label>
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search by item name or location..."
+                >
+            </div>
+
+            <div class="filter-group">
+                <div>
+                    <label for="typeFilter">Item Type</label>
+                    <select id="typeFilter">
+                        <option value="all">All Items</option>
+                        <option value="lost">Lost Items</option>
+                        <option value="found">Found Items</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="categoryFilter">Category</label>
+                    <select id="categoryFilter">
+                        <option value="all">All Categories</option>
+                        <option value="Electronics">Electronics</option>
+                        <option value="Books">Books</option>
+                        <option value="Accessories">Accessories</option>
+                        <option value="Documents">Documents</option>
+                        <option value="Clothing">Clothing</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+            </div>
+
+            <button id="clearFilters" class="clear-btn" type="button">
+                Clear Filters
+            </button>
+
+        </section>
+
+        <section class="results-heading">
+            <h2>Reported Items</h2>
+            <p id="resultCount" aria-live="polite">0 items found</p>
+        </section>
+
+        <section id="itemsContainer" class="items-grid">
+            <!-- Items are displayed here using JavaScript -->
+        </section>
+
+        <div id="emptyMessage" class="empty-message" hidden>
+            <div class="empty-icon">🔍</div>
+            <h3>No items found</h3>
+            <p>Try changing your search or filters.</p>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Campus Lost & Found | Helping our campus community reconnect with belongings.</p>
+    </footer>
+
+    <script src="view.js"></script>
+</body>
+</html>
